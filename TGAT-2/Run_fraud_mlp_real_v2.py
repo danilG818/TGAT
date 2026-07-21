@@ -8,10 +8,10 @@ from Elleptik_data import load_elliptic, temporal_split
 
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
-TGAT_MATRIX_PATH = "/content/drive/MyDrive/Colab Notebooks/TGAT/graph_representation_step49.npy"
-TGAT_IDS_PATH = "/content/drive/MyDrive/Colab Notebooks/TGAT/graph_representation_step49_node_ids.npy"
-GAE_MATRIX_PATH = "/content/drive/MyDrive/Colab Notebooks/TGAT/lg_embeddings.npy"
-GAE_IDS_PATH = "/content/drive/MyDrive/Colab Notebooks/TGAT/graph_representation_step49_node_ids.npy"
+TGAT_MATRIX_PATH = "/TGAT/graph_representation_step49.npy"
+TGAT_IDS_PATH = "/TGAT/graph_representation_step49_node_ids.npy"
+GAE_MATRIX_PATH = "/TGAT/lg_embeddings.npy"
+GAE_IDS_PATH = "/TGAT/graph_representation_step49_node_ids.npy"
 ELLIPTIC_DATA_DIR = "./elliptic_data"
 TRAIN_END_STEP = 34
 

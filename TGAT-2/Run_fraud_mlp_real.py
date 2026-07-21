@@ -29,10 +29,10 @@ device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 # ---------------------------------------------------------------------------
 # 1. Пути к файлам — ЗАМЕНИТЕ на свои
 # ---------------------------------------------------------------------------
-TGAT_MATRIX_PATH = "/content/drive/MyDrive/Colab Notebooks/TGAT/graph_representation_step30.npy"
-TGAT_IDS_PATH = "/content/drive/MyDrive/Colab Notebooks/TGAT/graph_representation_step30_node_ids.npy"
-GAE_MATRIX_PATH = "/content/drive/MyDrive/Colab Notebooks/TGAT/lg_embeddings.npy"          # матрица товарища
-GAE_IDS_PATH = "/content/drive/MyDrive/Colab Notebooks/TGAT/graph_representation_step30_node_ids.npy"                # ⚠️ обязательно нужен — узнайте у товарища,
+TGAT_MATRIX_PATH = "/TGAT/graph_representation_step30.npy"
+TGAT_IDS_PATH = "/TGAT/graph_representation_step30_node_ids.npy"
+GAE_MATRIX_PATH = "/TGAT/lg_embeddings.npy"          # матрица товарища
+GAE_IDS_PATH = "/TGAT/graph_representation_step30_node_ids.npy"                # ⚠️ обязательно нужен — узнайте у товарища,
                                                   # как называется файл с id для его матрицы
 ELLIPTIC_DATA_DIR = "./elliptic_data"           # папка с elliptic_txs_*.csv
 TRAIN_END_STEP = 34                              # 34 для настоящего датасета Elliptic (49 шагов)
